@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Env
+.env
+.env.*
+
+# Docker / local db artifacts
+postgres_data/
